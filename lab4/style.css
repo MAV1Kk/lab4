@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* клікабельні елементи */
+h2, h3, p, ul {
+    cursor: pointer;
+    padding: 8px;
+}
+
+/* активний стан */
+.active {
+    background-color: #333;
+    color: #ffffff;
+}
+
+/* зображення */
+.image-block {
+    margin: 20px 0;
+}
+
+/* кнопки */
+.buttons button {
+    margin-right: 10px;
+    padding: 8px 14px;
+    font-size: 14px;
+}

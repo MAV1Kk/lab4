@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="keywords" content="студент, веб-сторінка, HTML5, лабораторна робота">
+    <meta name="description" content="Персональна веб-сторінка студента. Лабораторна робота з HTML5.">
+    <meta name="author" content="[[Прізвище Ім'я]]">
+
+    <title>Гарбузюк М.В. – ІО-36</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1 абзац -->
+    <h2 id="el1">Гарбузюк Максим Вікторович</h2>
+
+    <!-- 2 абзац -->
+    <p id="el2">
+        Дата народження: 27.10.2006 <br>
+        Місце народження: Калинівка, Українська
+    </p>
+
+    <!-- 3 абзац -->
+    <p id="el3">
+        Освіта: <br>
+        Закінчив Калинівський Опорний заклад загальної середньої освіти. <br>
+        Навчаюсь у Національний технічний університет України «Київський політехнічний інститут імені Ігоря Сікорського», Факультет обчислювальної техніки, Спеціальність: компʼютерна інженерія.
+    </p>
+
+    <!-- Хобі -->
+    <h3 id="el4">Мої хобі</h3>
+    <ul id="el5">
+        <li>Програмування</li>
+        <li>Подорожі</li>
+        <li>Спорт</li>
+    </ul>
+
+    <!-- Улюблені книги / фільми -->
+    <h3>Улюблені книги / фільми</h3>
+    <ol>
+        <li>Інтерстеллар</li>
+        <li>Втеча з Шоушенка</li>
+        <li>1984 – Джордж Орвелл</li>
+    </ol>
+
+    <!-- Улюблене місто -->
+    <h3>Улюблене місто</h3>
+    <p>
+        Моє улюблене місто — <strong>Львів</strong>. 
+        Це місто з унікальною архітектурою, атмосферними вуличками та багатою історією.
+        Львів вражає культурою, кав'ярнями та старовинними будівлями.
+    </p>
+
+    <!-- Фото міста -->
+    <div class="image-block">
+        <a href="https://city-adm.lviv.ua" target="_blank">
+            <img id="cityImage"
+                 src="https://portalhistoryua.com/wp-content/webp-express/webp-images/uploads/2024/05/lviv.jpg.webp"
+                 alt="Місто Львів"
+                 width="300">
+        </a>
+    </div>
+
+    <!-- КНОПКИ -->
+    <div class="buttons">
+        <button onclick="addImage()">Додати</button>
+        <button onclick="increaseImage()">Збільшити</button>
+        <button onclick="decreaseImage()">Зменшити</button>
+        <button onclick="removeImage()">Видалити</button>
+    </div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>
